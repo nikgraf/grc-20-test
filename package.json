@@ -1,0 +1,15 @@
+{
+  "name": "grc-20-example",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@graphprotocol/grc-20": "^0.25.6"
+  }
+}
